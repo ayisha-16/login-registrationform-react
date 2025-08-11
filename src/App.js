@@ -1,13 +1,19 @@
 
-import React from "react";
-import RegistrationForm from "./components/RegistrationForm";
 
-function App() {
+import React, { useState } from "react";
+import LoginForm from "./LoginForm";
+import RegistrationForm from "./RegisterForm";
+
+export default function App() {
+  const [isLogin, setIsLogin] = useState(true);
+
   return (
     <div>
-      <RegistrationForm />
+      {isLogin ? (
+        <LoginForm onSwitch={() => setIsLogin(false)} />
+      ) : (
+        <RegistrationForm onSwitch={() => setIsLogin(true)} />
+      )}
     </div>
   );
 }
-
-export default App;
