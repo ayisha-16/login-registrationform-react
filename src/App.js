@@ -2,7 +2,7 @@
 
 import React, { useState } from "react";
 import LoginForm from "./LoginForm";
-import RegistrationForm from "./RegisterForm";
+import RegistrationForm from "./RegistrationForm";
 
 export default function App() {
   const [isLogin, setIsLogin] = useState(true);
